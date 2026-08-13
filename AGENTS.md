@@ -7,3 +7,15 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+# Project rules
+
+## Middleware: use `proxy.ts`, never `middleware.ts`
+
+**NEVER** create or use a `middleware.ts` file. It is deprecated in this version of
+Next.js (this project uses `next@16.3.0`). Middleware logic — including Clerk's
+`clerkMiddleware` and route protection — **must** live in `proxy.ts` instead.
+
+- Do not create, suggest, or scaffold `middleware.ts`.
+- Put all middleware/edge request handling in `proxy.ts`.
+- If you find a `middleware.ts`, migrate its logic to `proxy.ts`.
