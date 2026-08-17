@@ -1,7 +1,6 @@
 ---
 description: "Use when working on authentication, sign in / sign up, login, protected routes, session/user checks, middleware, or route redirects. Enforces Clerk as the ONLY auth provider, the protected /dashboard route, homepage-to-dashboard redirect for signed-in users, and modal sign in/up."
 name: "Clerk Authentication Rules"
-applyTo: ["app/**", "proxy.ts", "middleware.ts", "components/**"]
 ---
 
 # Clerk Authentication Rules

@@ -1,7 +1,6 @@
 ---
 description: "Use when building UI, adding components, writing JSX/TSX markup, buttons, forms, dialogs, inputs, cards, menus, or any visual element. Enforces shadcn/ui as the ONLY component source — no custom or hand-rolled components."
 name: "shadcn/ui Component Rules"
-applyTo: ["app/**", "components/**"]
 ---
 
 # shadcn/ui Component Rules

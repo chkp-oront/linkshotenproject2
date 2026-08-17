@@ -19,3 +19,9 @@ Next.js (this project uses `next@16.3.0`). Middleware logic — including Clerk'
 - Do not create, suggest, or scaffold `middleware.ts`.
 - Put all middleware/edge request handling in `proxy.ts`.
 - If you find a `middleware.ts`, migrate its logic to `proxy.ts`.
+
+## Data mutations: server actions only
+
+All data mutations go through server actions with typed inputs, zod validation,
+an auth check, and `/data` helper functions wrapping Drizzle. See
+[.github/instructions/server-actions.instructions.md](.github/instructions/server-actions.instructions.md).
